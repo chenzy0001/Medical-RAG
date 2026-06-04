@@ -277,7 +277,7 @@ def _cli_main() -> None:
     setup_logging()
 
     temp_dir = Path(
-        r"E:\尚硅谷\智库\代码\shopkeeper_brain\knowledge\processor\import_process\import_temp_dir\万用表的使用\hybrid_auto")
+        r"E:\SGG\medical\Medical-RAG\knowledge\processor\import_process\import_temp_dir\万用表的使用\hybrid_auto")
 
     input_path = temp_dir / "chunks_vector.json"
     output_path = temp_dir / "chunks_vector_ids.json"

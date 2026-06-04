@@ -253,7 +253,7 @@ class ItemNameRecognitionNode(BaseNode):
 import  json
 if __name__ == '__main__':
     # 1. 读取chunk.json
-    chunk_json_path = r"E:\尚硅谷\智库\代码\shopkeeper_brain\knowledge\processor\import_process\import_temp_dir\万用表的使用\hybrid_auto\chunks.json"
+    chunk_json_path = r"E:\SGG\medical\Medical-RAG\knowledge\processor\import_process\import_temp_dir\万用表的使用\hybrid_auto\chunks.json"
     with open(chunk_json_path, "r", encoding="utf-8") as f:
         chunk_content = json.load(f)
     # 2. 构建state

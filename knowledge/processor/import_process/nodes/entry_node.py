@@ -34,7 +34,7 @@ class EntryNode(BaseNode):
         if not file_dir or not import_file_path:
             raise ValidationError("文件目录或者文件不存在", self.name)
 
-        # import_file_path: E:\尚硅谷\智库\代码\shopkeeper_brain\knowledge\processor\import_process\import_temp_dir\万用表的使用.pdf
+        # import_file_path: E:\SGG\medical\Medical-RAG\knowledge\processor\import_process\import_temp_dir\万用表的使用.pdf
         # 3.使用标准的Path对象操作文件逻辑
         path = Path(import_file_path)
 
@@ -63,13 +63,13 @@ class EntryNode(BaseNode):
 
 ############测试###############
 if __name__ == '__main__':
-    # pdf_path = r"E:\尚硅谷\智库\代码\shopkeeper_brain\knowledge\processor\import_process\import_temp_dir\万用表的使用.pdf"
+    # pdf_path = r"E:\SGG\medical\Medical-RAG\knowledge\processor\import_process\import_temp_dir\万用表的使用.pdf"
     # 方式一： 直接实例该节点对象 调用process方法
     # setup_logging()
     # # 1. 构建该节点需要的state
     # test_entry_state = {
-    #     "file_dir":r"E:\尚硅谷\智库\代码\shopkeeper_brain\knowledge\processor\import_process\import_temp_dir",
-    #     "import_file_path": r"E:\尚硅谷\智库\代码\shopkeeper_brain\knowledge\processor\import_process\import_temp_dir\万用表的使用.pdf"
+    #     "file_dir":r"E:\SGG\medical\Medical-RAG\knowledge\processor\import_process\import_temp_dir",
+    #     "import_file_path": r"E:\SGG\medical\Medical-RAG\knowledge\processor\import_process\import_temp_dir\万用表的使用.pdf"
     # }
     #
     # # 2. 实例EntryNode节点
@@ -85,8 +85,8 @@ if __name__ == '__main__':
     setup_logging()
     # 1. 构建该节点需要的state
     test_entry_state = {
-        "file_dir": r"E:\尚硅谷\智库\代码\shopkeeper_brain\knowledge\processor\import_process\import_temp_dir",
-        "import_file_path": r"E:\尚硅谷\智库\代码\shopkeeper_brain\knowledge\processor\import_process\import_temp_dir\万用表的使用.pdf"
+        "file_dir": r"E:\SGG\medical\Medical-RAG\knowledge\processor\import_process\import_temp_dir",
+        "import_file_path": r"E:\SGG\medical\Medical-RAG\knowledge\processor\import_process\import_temp_dir\万用表的使用.pdf"
     }
 
     # 2. 实例EntryNode节点

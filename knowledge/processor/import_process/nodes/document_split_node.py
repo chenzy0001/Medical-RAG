@@ -390,15 +390,14 @@ if __name__ == '__main__':
 
     document_node = DocumentSplitNode()
     # 构造状态字典
-    # file_path = r"E:\尚硅谷\智库\代码\shopkeeper_brain\knowledge\test\import\test_spilt_1.md"
-    file_path = r"E:\SGG\智库\代码\shopkeeper_brain\docs\hybrid_auto\万用表的使用.md"
+    file_path = r"E:\SGG\medical\Medical-RAG\docs\hybrid_auto\万用表的使用.md"
     with open(file_path, "r", encoding="utf-8") as f:
         content = f.read()
 
     state = {
         "file_title": "万用表的使用",
         "md_content": content,
-        "file_dir":r"E:\SGG\智库\代码\shopkeeper_brain\knowledge\processor\import_process\import_temp_dir\万用表的使用\hybrid_auto"
+        "file_dir":r"E:\SGG\medical\Medical-RAG\knowledge\processor\import_process\import_temp_dir\万用表的使用\hybrid_auto"
 
     }
     document_node.process(state)

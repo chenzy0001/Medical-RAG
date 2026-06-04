@@ -489,7 +489,7 @@ if __name__ == '__main__':
     img_md_node = MarkDownImageNode()
 
     state = {
-        "md_path": r"E:\尚硅谷\智库\代码\shopkeeper_brain\knowledge\processor\import_process\import_temp_dir\万用表的使用\hybrid_auto\万用表的使用.md"
+        "md_path": r"E:\SGG\medical\Medical-RAG\knowledge\processor\import_process\import_temp_dir\万用表的使用\hybrid_auto\万用表的使用.md"
     }
 
     img_md_node.process(state)

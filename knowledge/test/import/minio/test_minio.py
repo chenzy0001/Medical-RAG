@@ -11,7 +11,7 @@ def main():
                    secure=False
                    )
 
-    source_file = "E:\\SGG\medical\\shopkeeper_brain\\knowledge\\test\\万用表的使用_origin.pdf"
+    source_file = "E:\\SGG\\medical\\Medical-RAG\\knowledge\\test\\万用表的使用_origin.pdf"
 
     bucket_name = "test"
     destination_file = "temp_3.png"

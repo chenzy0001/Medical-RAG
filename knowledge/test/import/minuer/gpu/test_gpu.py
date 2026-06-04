@@ -14,5 +14,5 @@ print(f"设备名:{torch.cuda.get_device_name()}")
 
 # 3.默认使用解析后端是混合模式（hybrid:pineline+vlm）
 # mineru -p <input_path> -o <output_path>
-# mineru -p D:\\develop\\develop\\workspace\\pycharm\\251020\\shopkeeper_brain\\knowledge\\processor\\import_process\\import_temp_dir\\万用表的使用.pdf -o D:\\develop\\develop\\workspace\\pycharm\\251020\\shopkeeper_brain\\knowledge\\processor\\import_process\\output_temp_dir
+# mineru -p E:\\SGG\\medical\\Medical-RAG\\knowledge\\processor\\import_process\\import_temp_dir\\万用表的使用.pdf -o E:\\SGG\\medical\\Medical-RAG\\knowledge\\processor\\import_process\\output_temp_dir
 # --source local

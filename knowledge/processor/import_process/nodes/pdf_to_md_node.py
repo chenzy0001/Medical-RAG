@@ -239,8 +239,8 @@ if __name__ == '__main__':
     setup_logging()
     pdf_to_md_node = PdfToMdNode()
     pdf_to_md_node_init_state = {
-        "import_file_path": r"E:\SGG\medical\shopkeeper_brain\knowledge\test\万用表的使用_origin.pdf",
-        "file_dir": r"E:\SGG\medical\shopkeeper_brain\docs\result"
+        "import_file_path": r"E:\SGG\medical\Medical-RAG\knowledge\test\万用表的使用_origin.pdf",
+        "file_dir": r"E:\SGG\medical\Medical-RAG\docs\result"
     }
     processed_result = pdf_to_md_node.process(pdf_to_md_node_init_state)
     print(json.dumps(processed_result, indent=4, ensure_ascii=False))

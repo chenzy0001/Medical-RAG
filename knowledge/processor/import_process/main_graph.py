@@ -106,8 +106,8 @@ def run_import_graph(import_file_path: str, file_dir: str):
 if __name__ == '__main__':
     setup_logging()
 
-    import_file_path = r"D:\develop\develop\workspace\pycharm\251020\shopkeeper_brain\knowledge\processor\import_process\import_temp_dir\万用表的使用.pdf"
-    file_dir = r"D:\develop\develop\workspace\pycharm\251020\shopkeeper_brain\knowledge\processor\import_process\import_temp_dir"
+    import_file_path = r"E:\SGG\medical\Medical-RAG\knowledge\processor\import_process\import_temp_dir\万用表的使用.pdf"
+    file_dir = r"E:\SGG\medical\Medical-RAG\knowledge\processor\import_process\import_temp_dir"
     # 1. 测试编排流程
     final_state = run_import_graph(import_file_path=import_file_path, file_dir=file_dir)
     print(json.dumps(final_state, indent=2, ensure_ascii=False))

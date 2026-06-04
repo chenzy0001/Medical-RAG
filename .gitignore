@@ -1,0 +1,32 @@
+# 环境与配置
+.venv/
+.env
+*.env
+!.env.example
+.idea/
+.trae/
+.claude/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Docker 持久化数据
+volumes/
+
+# 临时数据
+temp_data/
+import_temp_dir/
+docs/hybrid_auto/
+*.log
+
+# 测试输出
+_test_*.json
+
+# 系统文件
+.DS_Store
+Thumbs.db
